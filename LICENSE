@@ -1,0 +1,39 @@
+Copyright (c) 2026 Rutwik Gulakala. All rights reserved.
+
+PROPRIETARY SOFTWARE - PROVIDED FOR PEER REVIEW ONLY
+
+This repository and all files in it (the "Software") are the exclusive property
+of the copyright holder. The Software is made available solely so that editors
+and reviewers of the manuscript "Neural Graph Elements: fast, generalizable
+learned elements for computational mechanics" can inspect it during the peer
+review of that manuscript.
+
+Permission is granted only to view and read the Software, and to run it
+locally, for the sole purpose of evaluating that manuscript during its peer
+review. No other right or licence is granted, expressly or by implication.
+
+Without the prior written permission of the copyright holder, you may not:
+
+  1. copy, reproduce or redistribute the Software, in whole or in part, in any
+     form or medium, except for transient copies needed to view or run it for
+     the review;
+  2. modify, adapt, translate or create derivative works of the Software;
+  3. use the Software, or any method, algorithm or result obtained with it,
+     for research, publication, teaching, commercial or any other purpose
+     beyond the peer review of the manuscript named above;
+  4. publish, present or disclose the Software, or results obtained with it,
+     to any third party;
+  5. reverse engineer, sublicense, sell, rent or lease the Software.
+
+This permission ends automatically when the peer review of the manuscript is
+concluded, or earlier on written notice from the copyright holder. On its end,
+all copies of the Software in your possession must be deleted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Requests for any use beyond peer review should be addressed to the
+corresponding author of the manuscript.
