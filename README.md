@@ -27,7 +27,7 @@ redistribution is not permitted.**
 
 ## Requirements
 
-Python 5.11 with NumPy, SciPy, PyTorch (tested with 2.10), pypardiso and gmsh.
+Python 3.11 with NumPy, SciPy, PyTorch (tested with 2.10), pypardiso and gmsh.
 
 ## Data and trained models
 
